@@ -1,0 +1,16 @@
+[
+  {
+    "id": "6d95fal7c7e40bea",
+    "username": "p20king",
+    "password": "p20king",
+    "expiresAt": "2025-11-22",
+    "allowOffline": true
+  },
+  {
+    "id": "android_device_id_2",
+    "username": "p20king",
+    "password": "p20king",
+    "expiresAt": "2025-11-22",
+    "allowOffline": false
+  }
+]
